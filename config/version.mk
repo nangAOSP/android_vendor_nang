@@ -1,0 +1,6 @@
+NANG_VERSION := 1.0
+NANG_BUILD_TYPE ?= UNOFFICIAL
+
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.nang.version=$(NANG_VERSION) \
+    ro.nang.build_type=$(NANG_BUILD_TYPE)
